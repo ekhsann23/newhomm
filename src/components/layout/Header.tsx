@@ -36,10 +36,11 @@ export function Header() {
   }, [open]);
 
   return (
+    <>
     <header
       className={cn(
         'sticky top-0 z-40 transition-all duration-300',
-        scrolled || open ? 'border-b border-line/70 bg-white/90 backdrop-blur-md' : 'bg-white/0',
+        open ? 'border-b border-line/70 bg-white' : scrolled ? 'border-b border-line/70 bg-white/90 backdrop-blur-md' : 'bg-white/0',
       )}
     >
       <div className="container-page flex h-16 items-center justify-between md:h-20">
@@ -83,14 +84,17 @@ export function Header() {
           </button>
         </div>
       </div>
+    </header>
 
-      {/* Mobile navigation */}
-      <div
+    {/* Mobile navigation — sengaja DI LUAR <header>: backdrop-filter pada header membuat
+        elemen `fixed` di dalamnya terkunci ke kotak header (bug menu transparan). */}
+    <div
         id="mobile-nav"
         className={cn(
-          'fixed inset-x-0 bottom-0 top-16 z-40 bg-white transition-[opacity,visibility] duration-200 md:top-20 lg:hidden',
+          'fixed inset-0 z-30 overflow-y-auto bg-white pt-16 transition-[opacity,visibility] duration-200 md:pt-20 lg:hidden',
           open ? 'visible opacity-100' : 'invisible opacity-0',
         )}
+        aria-hidden={!open}
       >
         <nav aria-label="Navigasi mobile" className="container-page flex h-full flex-col py-6">
           <ul className="flex flex-col">
@@ -117,6 +121,6 @@ export function Header() {
           </ButtonLink>
         </nav>
       </div>
-    </header>
+    </>
   );
 }
