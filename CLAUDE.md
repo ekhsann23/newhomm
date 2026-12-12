@@ -7,11 +7,11 @@ Repo: github.com/ekhsann23/newhomm (public). Netlify Free: 300 kredit/bulan, 15 
 Hanya paket gratis & open-source. Jangan tambah dependency yang tidak perlu.
 
 ## Status
-Phase 1–3 sudah ditulis (lihat DEVELOPMENT_PROGRESS.md), tetapi dibuat di lingkungan tanpa npm:
-**belum pernah `npm install` / build / dijalankan di browser.**
+Phase 1–3 selesai dan live di https://newhomm.netlify.app (Supabase ref `jdqgvegnmqepypovtrgg`).
+Lihat DEVELOPMENT_PROGRESS.md. Commit dokumentasi saja → pakai `[skip netlify]` di pesan commit.
 
 ## Tugas pertama di Claude Code
-1. `npm install` lalu `npm run build` — perbaiki semua error TypeScript/Vite.
+1. `npm install` (build Netlify sudah lolos).
 2. `npm run dev`, uji semua halaman di 360/390/768/1024/1440 px: tanpa horizontal overflow,
    menu mobile, carousel, filter, Load More, form validasi, tidak ada console error.
 3. Update DEVELOPMENT_PROGRESS.md.

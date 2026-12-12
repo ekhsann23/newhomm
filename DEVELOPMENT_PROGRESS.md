@@ -26,16 +26,24 @@ _Terakhir diperbarui: 12 Desember 2026_
   status palsu, dan update properti tanpa login → ditolak.
 - Catatan: project Supabase baru tidak memberi grant Data API otomatis → migration kini berisi
   `GRANT` eksplisit (RLS tetap penentu baris).
-- Hosting: Netlify (sedang disiapkan).
+- Hosting: Netlify — **https://newhomm.netlify.app** (deploy otomatis dari `main`).
+  Env: VITE_SUPABASE_URL, VITE_SUPABASE_ANON_KEY, VITE_SITE_URL.
+  Commit yang hanya dokumentasi: tambahkan `[skip netlify]` di pesan commit agar tidak memicu deploy.
+
+## Hasil uji situs live (12 Des 2026)
+- Build Netlify pertama sukses (23 detik), sitemap memuat slug properti dari Supabase.
+- Tanpa console error; data dari Supabase (bukan mode pratinjau).
+- Search `?q=bali` → 1 hasil; filter house+available+harga naik → 3 hasil urut benar.
+- Akses langsung `/properties/grizzly-cottage-demo` OK (redirect SPA), title/canonical/JSON-LD benar, related tampil.
+- 360 px: tidak ada horizontal overflow (home, contact). Validasi form kontak menampilkan 4 pesan error.
+- WhatsApp & telepon tersembunyi karena belum diisi di website_settings (sesuai desain).
 
 ## Belum diverifikasi (penting)
-- Kode ditulis di lingkungan **tanpa akses npm**, jadi `npm install`, `npm run build`,
-  dan uji browser **belum dijalankan**. Pemeriksaan yang sudah dilakukan: type-check
-  TypeScript dengan stub library (lolos untuk kode proyek). Langkah pertama berikutnya:
-  `npm install && npm run build`, perbaiki bila ada error.
+- Belum diuji: 390/768/1024/1440 px secara visual menyeluruh, kirim form sukses dari UI,
+  newsletter dari UI, Lighthouse.
 
 ## Berikutnya
-1. Build & uji lokal; uji responsif 360/390/768/1024/1440.
+1. Lengkapi uji responsif & Lighthouse.
 2. **Phase 4** — `/admin/login`, `ProtectedRoute` (sesi + `admin_profiles`), overview statistik,
    CRUD properti + upload foto ke Storage (kompres ke WebP di browser), inquiry management,
    website settings (logo, headline, kontak, sosial).
