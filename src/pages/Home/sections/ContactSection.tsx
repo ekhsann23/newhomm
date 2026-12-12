@@ -1,5 +1,7 @@
 import { InquiryForm } from '@/components/forms/InquiryForm';
 import { Reveal } from '@/components/common/Reveal';
+import { SITE_IMAGES } from '@/config/images';
+import { imgSrcSet, imgUrl } from '@/utils/image';
 
 export function ContactSection() {
   return (
@@ -13,7 +15,7 @@ export function ContactSection() {
           <InquiryForm className="mt-8 max-w-lg" idPrefix="home-inq" />
         </Reveal>
         <Reveal delay={120} className="hidden md:block">
-          <img src="/images/placeholders/house-wood.svg" alt="Ilustrasi rumah kayu modern" loading="lazy" decoding="async"
+          <img src={imgUrl(SITE_IMAGES.contact, 640, 768)} srcSet={imgSrcSet(SITE_IMAGES.contact, 640, 768)} alt="Rumah kayu bergaya A-frame di tengah hutan" loading="lazy" decoding="async"
             width={1200} height={900} className="aspect-[4/5] w-full object-cover lg:aspect-[5/6]" />
         </Reveal>
       </div>

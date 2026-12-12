@@ -11,7 +11,7 @@ export const DEMO_CATEGORIES: Category[] = [
     "slug": "house",
     "name": "House",
     "description": "Rumah tapak untuk keluarga, dari rumah minimalis hingga hunian premium.",
-    "image_url": "/images/placeholders/house-modern.svg",
+    "image_url": "https://images.unsplash.com/photo-1591474200742-8e512e6f98f8",
     "display_order": 1
   },
   {
@@ -19,7 +19,7 @@ export const DEMO_CATEGORIES: Category[] = [
     "slug": "apartment",
     "name": "Apartment",
     "description": "Unit apartemen praktis di pusat kota.",
-    "image_url": "/images/placeholders/apartment.svg",
+    "image_url": "https://images.unsplash.com/photo-1624204386084-dd8c05e32226",
     "display_order": 2
   },
   {
@@ -27,7 +27,7 @@ export const DEMO_CATEGORIES: Category[] = [
     "slug": "villa",
     "name": "Villa",
     "description": "Villa untuk hunian maupun investasi sewa.",
-    "image_url": "/images/placeholders/villa.svg",
+    "image_url": "https://images.unsplash.com/photo-1581974206939-b42731ea9dc9",
     "display_order": 3
   },
   {
@@ -35,7 +35,7 @@ export const DEMO_CATEGORIES: Category[] = [
     "slug": "land",
     "name": "Land",
     "description": "Kavling tanah siap bangun.",
-    "image_url": "/images/placeholders/land.svg",
+    "image_url": "https://images.unsplash.com/photo-1494187570835-b188e7f0f26e",
     "display_order": 4
   },
   {
@@ -43,7 +43,7 @@ export const DEMO_CATEGORIES: Category[] = [
     "slug": "commercial",
     "name": "Commercial Property",
     "description": "Ruko, kantor, dan ruang usaha.",
-    "image_url": "/images/placeholders/commercial.svg",
+    "image_url": "https://images.unsplash.com/photo-1621831337128-35676ca30868",
     "display_order": 5
   }
 ];
@@ -81,15 +81,15 @@ export const DEMO_PROPERTIES: Property[] = [
       {
         "id": "00000000-0000-4000-a000-000001000000",
         "property_id": "00000000-0000-4000-8000-000000000001",
-        "image_url": "/images/placeholders/house-modern.svg",
-        "alt_text": "Ilustrasi placeholder Oscanada Residence (DEMO)",
+        "image_url": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914",
+        "alt_text": "Foto ilustrasi Unsplash, bukan foto Oscanada Residence (DEMO)",
         "display_order": 0
       },
       {
         "id": "00000000-0000-4000-a000-000001000001",
         "property_id": "00000000-0000-4000-8000-000000000001",
-        "image_url": "/images/placeholders/interior.svg",
-        "alt_text": "Ilustrasi placeholder Oscanada Residence (DEMO)",
+        "image_url": "https://images.unsplash.com/photo-1600121848594-d8644e57abab",
+        "alt_text": "Foto ilustrasi Unsplash, bukan foto Oscanada Residence (DEMO)",
         "display_order": 1
       }
     ]
@@ -126,15 +126,15 @@ export const DEMO_PROPERTIES: Property[] = [
       {
         "id": "00000000-0000-4000-a000-000002000000",
         "property_id": "00000000-0000-4000-8000-000000000002",
-        "image_url": "/images/placeholders/apartment.svg",
-        "alt_text": "Ilustrasi placeholder Pullman Loft (DEMO)",
+        "image_url": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00",
+        "alt_text": "Foto ilustrasi Unsplash, bukan foto Pullman Loft (DEMO)",
         "display_order": 0
       },
       {
         "id": "00000000-0000-4000-a000-000002000001",
         "property_id": "00000000-0000-4000-8000-000000000002",
-        "image_url": "/images/placeholders/interior.svg",
-        "alt_text": "Ilustrasi placeholder Pullman Loft (DEMO)",
+        "image_url": "https://images.unsplash.com/photo-1617228069096-4638a7ffc906",
+        "alt_text": "Foto ilustrasi Unsplash, bukan foto Pullman Loft (DEMO)",
         "display_order": 1
       }
     ]
@@ -171,15 +171,15 @@ export const DEMO_PROPERTIES: Property[] = [
       {
         "id": "00000000-0000-4000-a000-000003000000",
         "property_id": "00000000-0000-4000-8000-000000000003",
-        "image_url": "/images/placeholders/villa.svg",
-        "alt_text": "Ilustrasi placeholder Holiday Villa Canggu (DEMO)",
+        "image_url": "https://images.unsplash.com/photo-1613977257592-4871e5fcd7c4",
+        "alt_text": "Foto ilustrasi Unsplash, bukan foto Holiday Villa Canggu (DEMO)",
         "display_order": 0
       },
       {
         "id": "00000000-0000-4000-a000-000003000001",
         "property_id": "00000000-0000-4000-8000-000000000003",
-        "image_url": "/images/placeholders/interior.svg",
-        "alt_text": "Ilustrasi placeholder Holiday Villa Canggu (DEMO)",
+        "image_url": "https://images.unsplash.com/photo-1590476490365-e1a8e952fee4",
+        "alt_text": "Foto ilustrasi Unsplash, bukan foto Holiday Villa Canggu (DEMO)",
         "display_order": 1
       }
     ]
@@ -215,15 +215,15 @@ export const DEMO_PROPERTIES: Property[] = [
       {
         "id": "00000000-0000-4000-a000-000004000000",
         "property_id": "00000000-0000-4000-8000-000000000004",
-        "image_url": "/images/placeholders/interior.svg",
-        "alt_text": "Ilustrasi placeholder Venice Townhouse (DEMO)",
+        "image_url": "https://images.unsplash.com/photo-1628744448840-55bdb2497bd4",
+        "alt_text": "Foto ilustrasi Unsplash, bukan foto Venice Townhouse (DEMO)",
         "display_order": 0
       },
       {
         "id": "00000000-0000-4000-a000-000004000001",
         "property_id": "00000000-0000-4000-8000-000000000004",
-        "image_url": "/images/placeholders/house-modern.svg",
-        "alt_text": "Ilustrasi placeholder Venice Townhouse (DEMO)",
+        "image_url": "https://images.unsplash.com/photo-1556911220-bff31c812dba",
+        "alt_text": "Foto ilustrasi Unsplash, bukan foto Venice Townhouse (DEMO)",
         "display_order": 1
       }
     ]
@@ -260,15 +260,15 @@ export const DEMO_PROPERTIES: Property[] = [
       {
         "id": "00000000-0000-4000-a000-000005000000",
         "property_id": "00000000-0000-4000-8000-000000000005",
-        "image_url": "/images/placeholders/porch.svg",
-        "alt_text": "Ilustrasi placeholder Grizzly Cottage (DEMO)",
+        "image_url": "https://images.unsplash.com/photo-1518107784960-eb57c673a7ba",
+        "alt_text": "Foto ilustrasi Unsplash, bukan foto Grizzly Cottage (DEMO)",
         "display_order": 0
       },
       {
         "id": "00000000-0000-4000-a000-000005000001",
         "property_id": "00000000-0000-4000-8000-000000000005",
-        "image_url": "/images/placeholders/house-wood.svg",
-        "alt_text": "Ilustrasi placeholder Grizzly Cottage (DEMO)",
+        "image_url": "https://images.unsplash.com/photo-1598928506311-c55ded91a20c",
+        "alt_text": "Foto ilustrasi Unsplash, bukan foto Grizzly Cottage (DEMO)",
         "display_order": 1
       }
     ]
@@ -304,8 +304,8 @@ export const DEMO_PROPERTIES: Property[] = [
       {
         "id": "00000000-0000-4000-a000-000006000000",
         "property_id": "00000000-0000-4000-8000-000000000006",
-        "image_url": "/images/placeholders/land.svg",
-        "alt_text": "Ilustrasi placeholder Kavling Hijau Sentul (DEMO)",
+        "image_url": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab",
+        "alt_text": "Foto ilustrasi Unsplash, bukan foto Kavling Hijau Sentul (DEMO)",
         "display_order": 0
       }
     ]
@@ -341,8 +341,8 @@ export const DEMO_PROPERTIES: Property[] = [
       {
         "id": "00000000-0000-4000-a000-000007000000",
         "property_id": "00000000-0000-4000-8000-000000000007",
-        "image_url": "/images/placeholders/commercial.svg",
-        "alt_text": "Ilustrasi placeholder Ruko Niaga Darmo (DEMO)",
+        "image_url": "https://images.unsplash.com/photo-1634316010579-465525ebab20",
+        "alt_text": "Foto ilustrasi Unsplash, bukan foto Ruko Niaga Darmo (DEMO)",
         "display_order": 0
       }
     ]
@@ -378,9 +378,16 @@ export const DEMO_PROPERTIES: Property[] = [
       {
         "id": "00000000-0000-4000-a000-000008000000",
         "property_id": "00000000-0000-4000-8000-000000000008",
-        "image_url": "/images/placeholders/apartment.svg",
-        "alt_text": "Ilustrasi placeholder Skyline Suites (DEMO)",
+        "image_url": "https://images.unsplash.com/photo-1580216643062-cf460548a66a",
+        "alt_text": "Foto ilustrasi Unsplash, bukan foto Skyline Suites (DEMO)",
         "display_order": 0
+      },
+      {
+        "id": "00000000-0000-4000-a000-000008000001",
+        "property_id": "00000000-0000-4000-8000-000000000008",
+        "image_url": "https://images.unsplash.com/photo-1600121848594-d8644e57abab",
+        "alt_text": "Foto ilustrasi Unsplash, bukan foto Skyline Suites (DEMO)",
+        "display_order": 1
       }
     ]
   },
@@ -415,15 +422,15 @@ export const DEMO_PROPERTIES: Property[] = [
       {
         "id": "00000000-0000-4000-a000-000009000000",
         "property_id": "00000000-0000-4000-8000-000000000009",
-        "image_url": "/images/placeholders/house-wood.svg",
-        "alt_text": "Ilustrasi placeholder Rumah Kayu Batu (DEMO)",
+        "image_url": "https://images.unsplash.com/photo-1756706718604-ef4af3970e33",
+        "alt_text": "Foto ilustrasi Unsplash, bukan foto Rumah Kayu Batu (DEMO)",
         "display_order": 0
       },
       {
         "id": "00000000-0000-4000-a000-000009000001",
         "property_id": "00000000-0000-4000-8000-000000000009",
-        "image_url": "/images/placeholders/porch.svg",
-        "alt_text": "Ilustrasi placeholder Rumah Kayu Batu (DEMO)",
+        "image_url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750",
+        "alt_text": "Foto ilustrasi Unsplash, bukan foto Rumah Kayu Batu (DEMO)",
         "display_order": 1
       }
     ]

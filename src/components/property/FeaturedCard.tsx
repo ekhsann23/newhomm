@@ -4,7 +4,7 @@ import type { Property } from '@/types';
 import { Stars } from '@/components/common/Stars';
 import { DemoBadge } from '@/components/common/Badge';
 import { formatPriceShort, periodSuffix } from '@/lib/format';
-import { coverImage } from '@/utils/image';
+import { coverImage, imgSrcSet, imgUrl } from '@/utils/image';
 import { t } from '@/i18n';
 
 /** Card bernomor (01, 02) dengan kotak info menumpuk di kanan-bawah, sesuai referensi. */
@@ -15,7 +15,7 @@ export function FeaturedCard({ property: p, index, typeName }: { property: Prope
         {String(index + 1).padStart(2, '0')}
       </span>
       <Link to={`/properties/${p.slug}`} className="block overflow-hidden bg-surface" aria-label={`${t.common.viewDetails}: ${p.title}`}>
-        <img src={coverImage(p)} alt={p.property_images?.[0]?.alt_text ?? p.title} loading="lazy" decoding="async"
+        <img src={imgUrl(coverImage(p), 800, 640)} srcSet={imgSrcSet(coverImage(p), 800, 640)} alt={p.property_images?.[0]?.alt_text ?? p.title} loading="lazy" decoding="async"
           width={800} height={600} className="img-zoom aspect-[4/3] w-full object-cover sm:aspect-[5/4]" />
       </Link>
       <div className="relative -mt-16 ml-auto w-[78%] bg-white p-5 shadow-card sm:w-[62%]">

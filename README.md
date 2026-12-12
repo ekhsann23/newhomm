@@ -49,6 +49,9 @@ Kontak, alamat, dan sosial media sengaja kosong sampai diisi pemilik bisnis — 
 yang kosong tidak ditampilkan (tidak ada tombol/link mati).
 
 ## Gambar
-Semua gambar saat ini adalah **ilustrasi placeholder SVG** buatan sendiri
-(`scripts/gen_placeholders.py`). Ganti dengan foto properti milik sendiri atau foto
-berlisensi melalui upload admin (Phase 4).
+- Foto dekoratif (hero, features, contact, about) & gambar kategori: foto **gratis Unsplash**
+  (Unsplash License — boleh komersial, atribusi tidak wajib; kredit kecil ada di footer).
+  Daftar ID ada di `src/config/images.ts` dan `scripts/gen_demo.py`. Jangan pakai foto Unsplash+.
+- Foto properti **DEMO** juga foto Unsplash dan diberi alt text "bukan foto properti ini".
+- **Listing asli wajib memakai foto properti itu sendiri**, diunggah lewat dashboard admin.
+- Placeholder SVG di `public/images/placeholders/` tetap dipakai sebagai cadangan.

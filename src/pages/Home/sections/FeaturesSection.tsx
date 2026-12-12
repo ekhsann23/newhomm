@@ -4,6 +4,8 @@ import { SectionHeading } from '@/components/common/SectionHeading';
 import { Reveal } from '@/components/common/Reveal';
 import { useSettings } from '@/context/SettingsContext';
 import { t } from '@/i18n';
+import { SITE_IMAGES } from '@/config/images';
+import { imgSrcSet, imgUrl } from '@/utils/image';
 
 interface Feature {
   icon: LucideIcon;
@@ -40,7 +42,7 @@ export function FeaturesSection() {
 
       <div className="mt-14 grid items-start gap-10 lg:grid-cols-[1fr_1.1fr] lg:gap-16">
         <Reveal className="hidden md:block">
-          <img src="/images/placeholders/building-tall.svg" alt="Ilustrasi gedung hunian modern" loading="lazy" decoding="async"
+          <img src={imgUrl(SITE_IMAGES.features, 600, 750)} srcSet={imgSrcSet(SITE_IMAGES.features, 600, 750)} alt="Gedung hunian modern berwarna putih" loading="lazy" decoding="async"
             width={900} height={1100} className="aspect-[4/3] w-full object-cover lg:aspect-[4/5]" />
         </Reveal>
         <ul className="grid gap-8 sm:grid-cols-2 lg:grid-cols-1 lg:gap-7">

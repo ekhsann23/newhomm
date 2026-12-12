@@ -2,11 +2,11 @@
 -- Aman dijalankan ulang (ON CONFLICT DO NOTHING).
 
 insert into public.categories (id, name, slug, description, image_url, display_order) values
-  ('00000000-0000-4000-9000-000000000001', 'House', 'house', 'Rumah tapak untuk keluarga, dari rumah minimalis hingga hunian premium.', '/images/placeholders/house-modern.svg', 1),
-  ('00000000-0000-4000-9000-000000000002', 'Apartment', 'apartment', 'Unit apartemen praktis di pusat kota.', '/images/placeholders/apartment.svg', 2),
-  ('00000000-0000-4000-9000-000000000003', 'Villa', 'villa', 'Villa untuk hunian maupun investasi sewa.', '/images/placeholders/villa.svg', 3),
-  ('00000000-0000-4000-9000-000000000004', 'Land', 'land', 'Kavling tanah siap bangun.', '/images/placeholders/land.svg', 4),
-  ('00000000-0000-4000-9000-000000000005', 'Commercial Property', 'commercial', 'Ruko, kantor, dan ruang usaha.', '/images/placeholders/commercial.svg', 5)
+  ('00000000-0000-4000-9000-000000000001', 'House', 'house', 'Rumah tapak untuk keluarga, dari rumah minimalis hingga hunian premium.', 'https://images.unsplash.com/photo-1591474200742-8e512e6f98f8', 1),
+  ('00000000-0000-4000-9000-000000000002', 'Apartment', 'apartment', 'Unit apartemen praktis di pusat kota.', 'https://images.unsplash.com/photo-1624204386084-dd8c05e32226', 2),
+  ('00000000-0000-4000-9000-000000000003', 'Villa', 'villa', 'Villa untuk hunian maupun investasi sewa.', 'https://images.unsplash.com/photo-1581974206939-b42731ea9dc9', 3),
+  ('00000000-0000-4000-9000-000000000004', 'Land', 'land', 'Kavling tanah siap bangun.', 'https://images.unsplash.com/photo-1494187570835-b188e7f0f26e', 4),
+  ('00000000-0000-4000-9000-000000000005', 'Commercial Property', 'commercial', 'Ruko, kantor, dan ruang usaha.', 'https://images.unsplash.com/photo-1621831337128-35676ca30868', 5)
 on conflict (slug) do nothing;
 
 insert into public.properties (id, title, slug, description, property_type, price, price_period, location, address, land_area, building_area, bedrooms, bathrooms, floors, facilities, status, featured, is_published, is_demo, rating, created_at, updated_at) values
@@ -22,21 +22,22 @@ insert into public.properties (id, title, slug, description, property_type, pric
 on conflict (slug) do nothing;
 
 insert into public.property_images (id, property_id, image_url, alt_text, display_order) values
-  ('00000000-0000-4000-a000-000001000000', '00000000-0000-4000-8000-000000000001', '/images/placeholders/house-modern.svg', 'Ilustrasi placeholder Oscanada Residence (DEMO)', 0),
-  ('00000000-0000-4000-a000-000001000001', '00000000-0000-4000-8000-000000000001', '/images/placeholders/interior.svg', 'Ilustrasi placeholder Oscanada Residence (DEMO)', 1),
-  ('00000000-0000-4000-a000-000002000000', '00000000-0000-4000-8000-000000000002', '/images/placeholders/apartment.svg', 'Ilustrasi placeholder Pullman Loft (DEMO)', 0),
-  ('00000000-0000-4000-a000-000002000001', '00000000-0000-4000-8000-000000000002', '/images/placeholders/interior.svg', 'Ilustrasi placeholder Pullman Loft (DEMO)', 1),
-  ('00000000-0000-4000-a000-000003000000', '00000000-0000-4000-8000-000000000003', '/images/placeholders/villa.svg', 'Ilustrasi placeholder Holiday Villa Canggu (DEMO)', 0),
-  ('00000000-0000-4000-a000-000003000001', '00000000-0000-4000-8000-000000000003', '/images/placeholders/interior.svg', 'Ilustrasi placeholder Holiday Villa Canggu (DEMO)', 1),
-  ('00000000-0000-4000-a000-000004000000', '00000000-0000-4000-8000-000000000004', '/images/placeholders/interior.svg', 'Ilustrasi placeholder Venice Townhouse (DEMO)', 0),
-  ('00000000-0000-4000-a000-000004000001', '00000000-0000-4000-8000-000000000004', '/images/placeholders/house-modern.svg', 'Ilustrasi placeholder Venice Townhouse (DEMO)', 1),
-  ('00000000-0000-4000-a000-000005000000', '00000000-0000-4000-8000-000000000005', '/images/placeholders/porch.svg', 'Ilustrasi placeholder Grizzly Cottage (DEMO)', 0),
-  ('00000000-0000-4000-a000-000005000001', '00000000-0000-4000-8000-000000000005', '/images/placeholders/house-wood.svg', 'Ilustrasi placeholder Grizzly Cottage (DEMO)', 1),
-  ('00000000-0000-4000-a000-000006000000', '00000000-0000-4000-8000-000000000006', '/images/placeholders/land.svg', 'Ilustrasi placeholder Kavling Hijau Sentul (DEMO)', 0),
-  ('00000000-0000-4000-a000-000007000000', '00000000-0000-4000-8000-000000000007', '/images/placeholders/commercial.svg', 'Ilustrasi placeholder Ruko Niaga Darmo (DEMO)', 0),
-  ('00000000-0000-4000-a000-000008000000', '00000000-0000-4000-8000-000000000008', '/images/placeholders/apartment.svg', 'Ilustrasi placeholder Skyline Suites (DEMO)', 0),
-  ('00000000-0000-4000-a000-000009000000', '00000000-0000-4000-8000-000000000009', '/images/placeholders/house-wood.svg', 'Ilustrasi placeholder Rumah Kayu Batu (DEMO)', 0),
-  ('00000000-0000-4000-a000-000009000001', '00000000-0000-4000-8000-000000000009', '/images/placeholders/porch.svg', 'Ilustrasi placeholder Rumah Kayu Batu (DEMO)', 1)
+  ('00000000-0000-4000-a000-000001000000', '00000000-0000-4000-8000-000000000001', 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914', 'Foto ilustrasi Unsplash, bukan foto Oscanada Residence (DEMO)', 0),
+  ('00000000-0000-4000-a000-000001000001', '00000000-0000-4000-8000-000000000001', 'https://images.unsplash.com/photo-1600121848594-d8644e57abab', 'Foto ilustrasi Unsplash, bukan foto Oscanada Residence (DEMO)', 1),
+  ('00000000-0000-4000-a000-000002000000', '00000000-0000-4000-8000-000000000002', 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00', 'Foto ilustrasi Unsplash, bukan foto Pullman Loft (DEMO)', 0),
+  ('00000000-0000-4000-a000-000002000001', '00000000-0000-4000-8000-000000000002', 'https://images.unsplash.com/photo-1617228069096-4638a7ffc906', 'Foto ilustrasi Unsplash, bukan foto Pullman Loft (DEMO)', 1),
+  ('00000000-0000-4000-a000-000003000000', '00000000-0000-4000-8000-000000000003', 'https://images.unsplash.com/photo-1613977257592-4871e5fcd7c4', 'Foto ilustrasi Unsplash, bukan foto Holiday Villa Canggu (DEMO)', 0),
+  ('00000000-0000-4000-a000-000003000001', '00000000-0000-4000-8000-000000000003', 'https://images.unsplash.com/photo-1590476490365-e1a8e952fee4', 'Foto ilustrasi Unsplash, bukan foto Holiday Villa Canggu (DEMO)', 1),
+  ('00000000-0000-4000-a000-000004000000', '00000000-0000-4000-8000-000000000004', 'https://images.unsplash.com/photo-1628744448840-55bdb2497bd4', 'Foto ilustrasi Unsplash, bukan foto Venice Townhouse (DEMO)', 0),
+  ('00000000-0000-4000-a000-000004000001', '00000000-0000-4000-8000-000000000004', 'https://images.unsplash.com/photo-1556911220-bff31c812dba', 'Foto ilustrasi Unsplash, bukan foto Venice Townhouse (DEMO)', 1),
+  ('00000000-0000-4000-a000-000005000000', '00000000-0000-4000-8000-000000000005', 'https://images.unsplash.com/photo-1518107784960-eb57c673a7ba', 'Foto ilustrasi Unsplash, bukan foto Grizzly Cottage (DEMO)', 0),
+  ('00000000-0000-4000-a000-000005000001', '00000000-0000-4000-8000-000000000005', 'https://images.unsplash.com/photo-1598928506311-c55ded91a20c', 'Foto ilustrasi Unsplash, bukan foto Grizzly Cottage (DEMO)', 1),
+  ('00000000-0000-4000-a000-000006000000', '00000000-0000-4000-8000-000000000006', 'https://images.unsplash.com/photo-1495107334309-fcf20504a5ab', 'Foto ilustrasi Unsplash, bukan foto Kavling Hijau Sentul (DEMO)', 0),
+  ('00000000-0000-4000-a000-000007000000', '00000000-0000-4000-8000-000000000007', 'https://images.unsplash.com/photo-1634316010579-465525ebab20', 'Foto ilustrasi Unsplash, bukan foto Ruko Niaga Darmo (DEMO)', 0),
+  ('00000000-0000-4000-a000-000008000000', '00000000-0000-4000-8000-000000000008', 'https://images.unsplash.com/photo-1580216643062-cf460548a66a', 'Foto ilustrasi Unsplash, bukan foto Skyline Suites (DEMO)', 0),
+  ('00000000-0000-4000-a000-000008000001', '00000000-0000-4000-8000-000000000008', 'https://images.unsplash.com/photo-1600121848594-d8644e57abab', 'Foto ilustrasi Unsplash, bukan foto Skyline Suites (DEMO)', 1),
+  ('00000000-0000-4000-a000-000009000000', '00000000-0000-4000-8000-000000000009', 'https://images.unsplash.com/photo-1756706718604-ef4af3970e33', 'Foto ilustrasi Unsplash, bukan foto Rumah Kayu Batu (DEMO)', 0),
+  ('00000000-0000-4000-a000-000009000001', '00000000-0000-4000-8000-000000000009', 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750', 'Foto ilustrasi Unsplash, bukan foto Rumah Kayu Batu (DEMO)', 1)
 on conflict (id) do nothing;
 
 -- Pengaturan website. Kontak sengaja kosong: isi lewat dashboard admin.

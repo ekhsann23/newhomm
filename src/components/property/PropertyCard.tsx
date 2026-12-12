@@ -4,7 +4,7 @@ import type { Property } from '@/types';
 import { Stars } from '@/components/common/Stars';
 import { DemoBadge, StatusBadge, Badge } from '@/components/common/Badge';
 import { formatPriceShort, periodSuffix } from '@/lib/format';
-import { coverImage } from '@/utils/image';
+import { coverImage, imgSrcSet, imgUrl } from '@/utils/image';
 import { t } from '@/i18n';
 import { cn } from '@/utils/cn';
 
@@ -13,7 +13,7 @@ export function PropertyCard({ property: p, typeName, className }: { property: P
   return (
     <article className={cn('group flex flex-col', className)}>
       <Link to={`/properties/${p.slug}`} className="relative block overflow-hidden rounded-xl bg-surface" tabIndex={-1} aria-hidden="true">
-        <img src={img} alt="" loading="lazy" decoding="async" width={600} height={450}
+        <img src={imgUrl(img, 600, 450)} srcSet={imgSrcSet(img, 600, 450)} alt="" loading="lazy" decoding="async" width={600} height={450}
           className="img-zoom aspect-[4/3] w-full object-cover" />
         <div className="absolute left-3 top-3 flex flex-wrap gap-1.5">
           {p.is_demo && <DemoBadge />}

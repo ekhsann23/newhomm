@@ -1,5 +1,7 @@
 import { SearchBar } from '@/components/forms/SearchBar';
 import { useSettings } from '@/context/SettingsContext';
+import { SITE_IMAGES } from '@/config/images';
+import { imgUrl } from '@/utils/image';
 
 export function HeroSection() {
   const { hero_headline, hero_subheadline } = useSettings();
@@ -9,8 +11,10 @@ export function HeroSection() {
         {/* Foto: di atas pada mobile, kanan pada desktop dengan sudut kiri-bawah membulat */}
         <div className="relative lg:order-2">
           <img
-            src="/images/placeholders/hero-house.svg"
-            alt="Ilustrasi rumah klasik hitam putih"
+            src={imgUrl(SITE_IMAGES.hero, 1400)}
+            srcSet={`${imgUrl(SITE_IMAGES.hero, 800)} 800w, ${imgUrl(SITE_IMAGES.hero, 1400)} 1400w, ${imgUrl(SITE_IMAGES.hero, 2000)} 2000w`}
+            sizes="(min-width: 1024px) 56vw, 100vw"
+            alt="Rumah batu klasik beratap runcing"
             width={1200}
             height={1000}
             className="h-60 w-full object-cover grayscale sm:h-80 lg:absolute lg:inset-0 lg:h-full lg:rounded-bl-hero"

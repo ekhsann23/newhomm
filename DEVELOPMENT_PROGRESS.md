@@ -56,6 +56,13 @@ _Terakhir diperbarui: 12 Desember 2026_
 - File baru: `src/components/admin/*`, `src/pages/Admin/*`, `src/context/AuthContext.tsx`,
   `src/services/{auth,admin}.ts`, `src/utils/imageCompress.ts`.
 
+## Foto Unsplash (12 Des 2026)
+- Placeholder SVG diganti foto gratis Unsplash (dipilih manual, tanpa render 3D/Unsplash+):
+  hero, features, contact, about (`src/config/images.ts`), 5 kategori & 16 foto properti DEMO
+  (DB + `scripts/gen_demo.py` → demoData.ts/seed.sql).
+- `utils/image.ts → imgUrl/imgSrcSet`: ukuran sesuai tampilan via parameter CDN Unsplash (auto=format).
+- Kredit "Foto ilustrasi: Unsplash" di footer.
+
 ## Belum diverifikasi (penting)
 - Belum diuji: 390/768/1024/1440 px secara visual menyeluruh, kirim form sukses dari UI,
   newsletter dari UI, Lighthouse.

@@ -10,7 +10,7 @@ import { useAsync } from '@/hooks/useAsync';
 import { useCategories } from '@/hooks/useCategories';
 import { adminErrorMessage, adminListProperties, deleteProperty, updateProperty } from '@/services/admin';
 import { formatPriceShort, periodSuffix } from '@/lib/format';
-import { coverImage } from '@/utils/image';
+import { coverImage, imgUrl } from '@/utils/image';
 import type { Property } from '@/types';
 import { cn } from '@/utils/cn';
 
@@ -71,7 +71,7 @@ export default function AdminProperties() {
         <ul className="space-y-3">
           {data.map((p) => (
             <li key={p.id} className={cn('flex flex-col gap-4 rounded-xl bg-white p-4 shadow-card sm:flex-row sm:items-center', busy === p.id && 'opacity-60')}>
-              <img src={coverImage(p)} alt="" className="h-20 w-full rounded-md object-cover sm:w-28" loading="lazy" />
+              <img src={imgUrl(coverImage(p), 224, 160)} alt="" className="h-20 w-full rounded-md object-cover sm:w-28" loading="lazy" />
               <div className="min-w-0 flex-1">
                 <div className="flex flex-wrap items-center gap-1.5">
                   {p.is_demo && <DemoBadge />}

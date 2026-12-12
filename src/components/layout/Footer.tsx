@@ -58,6 +58,9 @@ export function Footer() {
       <div className="border-t border-brand/10">
         <p className="container-page py-6 text-center text-xs text-muted">
           © {new Date().getFullYear()} {brand_name}. {footer_note || 'All rights reserved.'}
+          <span className="mx-2" aria-hidden="true">·</span>
+          Foto ilustrasi:{' '}
+          <a href="https://unsplash.com/?utm_source=newhomm&utm_medium=referral" target="_blank" rel="noopener noreferrer" className="underline hover:text-brand">Unsplash</a>
         </p>
       </div>
     </footer>

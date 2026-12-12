@@ -4,6 +4,8 @@ import { ButtonLink } from '@/components/common/Button';
 import { Reveal } from '@/components/common/Reveal';
 import { useSettings } from '@/context/SettingsContext';
 import { useSeo } from '@/hooks/useSeo';
+import { SITE_IMAGES } from '@/config/images';
+import { imgSrcSet, imgUrl } from '@/utils/image';
 
 const SERVICES = [
   { icon: Search, title: 'Pencarian properti', text: 'Katalog dengan filter jenis, lokasi, status, dan harga.' },
@@ -26,7 +28,7 @@ export default function AboutPage() {
             <p className="mt-5 max-w-lg text-[15px] leading-relaxed text-ink/70">{brand_description}</p>
             <div className="mt-6"><PlaceholderNotice /></div>
           </div>
-          <img src="/images/placeholders/interior.svg" alt="Ilustrasi interior hunian" width={1200} height={900}
+          <img src={imgUrl(SITE_IMAGES.about, 900, 675)} srcSet={imgSrcSet(SITE_IMAGES.about, 900, 675)} alt="Interior ruang tamu bergaya modern" width={1200} height={900}
             className="aspect-[4/3] w-full object-cover lg:rounded-bl-hero" />
         </div>
       </section>

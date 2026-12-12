@@ -2,6 +2,8 @@ import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { SITE_URL } from '@/config/site';
 import { useSettings } from '@/context/SettingsContext';
+import { SITE_IMAGES } from '@/config/images';
+import { imgUrl } from '@/utils/image';
 
 interface SeoOptions {
   title?: string;
@@ -36,7 +38,7 @@ export function useSeo(opts: SeoOptions) {
     const title = opts.title ? `${opts.title} | ${brand_name}` : `${brand_name} — Find Your Dream Home`;
     const description = (opts.description || hero_subheadline).slice(0, 160);
     const url = `${SITE_URL}${pathname}`;
-    const image = absolute(opts.image || '/images/placeholders/hero-house.svg');
+    const image = absolute(imgUrl(opts.image || SITE_IMAGES.hero, 1200, 630));
 
     document.title = title;
     setMeta('name', 'description', description);

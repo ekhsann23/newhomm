@@ -12,6 +12,7 @@ import {
 } from '@/services/admin';
 import type { PricePeriod, PropertyImage, PropertyInput, PropertyStatus } from '@/types';
 import { slugify } from '@/utils/slug';
+import { imgUrl } from '@/utils/image';
 
 interface FormState {
   title: string; slug: string; description: string; property_type: string;
@@ -251,7 +252,7 @@ export default function AdminPropertyForm() {
                 <ul className="mt-4 space-y-3">
                   {images.map((img, i) => (
                     <li key={img.id} className="flex gap-3">
-                      <img src={img.image_url} alt="" className="h-16 w-20 shrink-0 rounded object-cover" />
+                      <img src={imgUrl(img.image_url, 160, 128)} alt="" className="h-16 w-20 shrink-0 rounded object-cover" />
                       <div className="min-w-0 flex-1">
                         <label className="sr-only" htmlFor={`alt-${img.id}`}>Alt text foto {i + 1}</label>
                         <input id={`alt-${img.id}`} defaultValue={img.alt_text ?? ''} placeholder="Alt text" onBlur={(e) => saveAlt(img, e.target.value.trim())}
