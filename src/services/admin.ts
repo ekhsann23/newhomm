@@ -16,6 +16,7 @@ export function adminErrorMessage(e: unknown): string {
   const err = e as { code?: string; message?: string };
   if (err?.code === '23505') return 'Slug sudah dipakai properti lain. Gunakan slug yang berbeda.';
   if (err?.code === '23514') return 'Ada nilai yang tidak memenuhi aturan (cek angka, panjang teks, atau format).';
+  if (err?.code === '23502') return 'Ada kolom wajib yang kosong.';
   if (err?.code === '23503') return 'Data terkait tidak ditemukan (cek kategori).';
   if (err?.code === '42501') return 'Akses ditolak. Pastikan akun Anda terdaftar sebagai admin.';
   if (e instanceof BackendNotConfiguredError) return 'Database belum dikonfigurasi.';

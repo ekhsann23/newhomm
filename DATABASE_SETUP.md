@@ -8,7 +8,8 @@
 ## 2. Jalankan migration
 1. Buka **SQL Editor → New query**.
 2. Salin seluruh isi `supabase/migrations/20261212000000_initial_schema.sql` → **Run**.
-3. Buat query baru, salin isi `supabase/seed.sql` → **Run** (data DEMO, kategori, settings).
+3. Jalankan juga migration lain di `supabase/migrations/` sesuai urutan nama file.
+4. Buat query baru, salin isi `supabase/seed.sql` → **Run** (data DEMO, kategori, settings).
 
 Migration membuat 7 tabel, index, constraint, trigger `updated_at`, fungsi `is_admin()`,
 seluruh **RLS policy**, dan bucket Storage `property-images` (publik baca, maks 5 MB,

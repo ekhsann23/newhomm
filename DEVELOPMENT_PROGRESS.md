@@ -45,7 +45,14 @@ _Terakhir diperbarui: 12 Desember 2026_
 - `services/admin.ts`: statistik, CRUD properti, upload/urut/hapus foto (WebP di browser,
   `utils/imageCompress.ts`), inquiry (status, catatan, hapus), upsert website_settings, upload logo.
 - Build Netlify sukses (main@b340dc9). Uji live: `/admin/inquiries` tanpa login → dialihkan ke
-  `/admin/login`, meta robots noindex, tanpa console error. Alur setelah login belum diuji (akun admin belum dibuat).
+  `/admin/login`, meta robots noindex, tanpa console error. Admin `hardian.azmi91@gmail.com` terdaftar; signup publik dimatikan.
+- Uji end-to-end (live): login → overview (9/7/1/1/0/0 benar) → kirim inquiry dari halaman detail →
+  muncul di admin → ubah status Follow Up + catatan tersimpan → buat properti draft (slug otomatis) →
+  draft 404 di halaman publik → simpan pengaturan. Data uji dihapus.
+- Bug ditemukan & diperbaiki: simpan pengaturan gagal karena `logo_url` NULL melanggar NOT NULL →
+  migration `20261212010000_settings_nullable.sql` (sudah dijalankan di Supabase).
+- Belum diuji otomatis: upload foto & logo (perlu memilih file manual), hapus properti/foto/inquiry
+  dari UI (memakai dialog konfirmasi browser).
 - File baru: `src/components/admin/*`, `src/pages/Admin/*`, `src/context/AuthContext.tsx`,
   `src/services/{auth,admin}.ts`, `src/utils/imageCompress.ts`.
 
