@@ -44,6 +44,8 @@ _Terakhir diperbarui: 12 Desember 2026_
 - `AuthContext` (sesi Supabase) + `ProtectedRoute` (sesi **dan** baris `admin_profiles`).
 - `services/admin.ts`: statistik, CRUD properti, upload/urut/hapus foto (WebP di browser,
   `utils/imageCompress.ts`), inquiry (status, catatan, hapus), upsert website_settings, upload logo.
+- Build Netlify sukses (main@b340dc9). Uji live: `/admin/inquiries` tanpa login → dialihkan ke
+  `/admin/login`, meta robots noindex, tanpa console error. Alur setelah login belum diuji (akun admin belum dibuat).
 - File baru: `src/components/admin/*`, `src/pages/Admin/*`, `src/context/AuthContext.tsx`,
   `src/services/{auth,admin}.ts`, `src/utils/imageCompress.ts`.
 
