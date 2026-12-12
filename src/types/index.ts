@@ -97,3 +97,28 @@ export interface SiteSettings {
   social_links: SocialLinks;
   footer_note: string;
 }
+
+export interface Inquiry {
+  id: string;
+  full_name: string;
+  email: string;
+  phone: string;
+  property_id: string | null;
+  message: string;
+  status: InquiryStatus;
+  admin_notes: string | null;
+  created_at: string;
+  properties?: { title: string; slug: string } | null;
+}
+
+export interface AdminStats {
+  totalProperties: number;
+  activeListings: number;
+  sold: number;
+  rented: number;
+  totalInquiries: number;
+  newInquiries: number;
+}
+
+/** Data form properti di dashboard admin (tanpa kolom otomatis). */
+export type PropertyInput = Omit<Property, 'id' | 'created_at' | 'updated_at' | 'property_images'>;

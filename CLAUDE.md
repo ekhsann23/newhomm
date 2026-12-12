@@ -15,7 +15,7 @@ Lihat DEVELOPMENT_PROGRESS.md. Commit dokumentasi saja → pakai `[skip netlify]
 2. `npm run dev`, uji semua halaman di 360/390/768/1024/1440 px: tanpa horizontal overflow,
    menu mobile, carousel, filter, Load More, form validasi, tidak ada console error.
 3. Update DEVELOPMENT_PROGRESS.md.
-4. Lanjut **Phase 4 — Admin dashboard** (blueprint: docs/PHASE1_DESIGN_ANALYSIS.md §6):
+4. ~~Phase 4 — Admin dashboard~~ (selesai, lihat ADMIN_GUIDE.md). Catatan blueprint asli: (blueprint: docs/PHASE1_DESIGN_ANALYSIS.md §6):
    `/admin/login`, ProtectedRoute (sesi Supabase **dan** baris `admin_profiles`), overview
    statistik, CRUD properti + upload foto ke bucket `property-images` (konversi WebP di browser),
    inquiry management (status new/contacted/follow_up/closed + catatan), website settings.

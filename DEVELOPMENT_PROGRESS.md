@@ -38,15 +38,22 @@ _Terakhir diperbarui: 12 Desember 2026_
 - 360 px: tidak ada horizontal overflow (home, contact). Validasi form kontak menampilkan 4 pesan error.
 - WhatsApp & telepon tersembunyi karena belum diisi di website_settings (sesuai desain).
 
+## Phase 4 — Admin dashboard (12 Des 2026)
+- Route lazy-load: `/admin/login`, `/admin` (overview), `/admin/properties`, `/admin/properties/new`,
+  `/admin/properties/:id`, `/admin/inquiries`, `/admin/settings`.
+- `AuthContext` (sesi Supabase) + `ProtectedRoute` (sesi **dan** baris `admin_profiles`).
+- `services/admin.ts`: statistik, CRUD properti, upload/urut/hapus foto (WebP di browser,
+  `utils/imageCompress.ts`), inquiry (status, catatan, hapus), upsert website_settings, upload logo.
+- File baru: `src/components/admin/*`, `src/pages/Admin/*`, `src/context/AuthContext.tsx`,
+  `src/services/{auth,admin}.ts`, `src/utils/imageCompress.ts`.
+
 ## Belum diverifikasi (penting)
 - Belum diuji: 390/768/1024/1440 px secara visual menyeluruh, kirim form sukses dari UI,
   newsletter dari UI, Lighthouse.
 
 ## Berikutnya
 1. Lengkapi uji responsif & Lighthouse.
-2. **Phase 4** — `/admin/login`, `ProtectedRoute` (sesi + `admin_profiles`), overview statistik,
-   CRUD properti + upload foto ke Storage (kompres ke WebP di browser), inquiry management,
-   website settings (logo, headline, kontak, sosial).
+2. Buat akun admin (lihat ADMIN_GUIDE.md) lalu uji seluruh alur admin end-to-end.
 3. Phase 5 — pengujian RLS dengan akun anon & admin, Lighthouse, mobile browser.
 4. Phase 6 — deploy Cloudflare Pages.
 
