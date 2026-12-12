@@ -1,0 +1,431 @@
+// AUTO-GENERATED oleh tools/gen_demo.py — sama dengan supabase/seed.sql.
+// Data ini HANYA dipakai saat Supabase belum dikonfigurasi (mode pratinjau).
+// Semua item berlabel DEMO dan bukan properti nyata.
+import type { Category, Property } from '@/types';
+
+const daysAgo = (d: number) => new Date(Date.now() - d * 86_400_000).toISOString();
+
+export const DEMO_CATEGORIES: Category[] = [
+  {
+    "id": "00000000-0000-4000-9000-000000000001",
+    "slug": "house",
+    "name": "House",
+    "description": "Rumah tapak untuk keluarga, dari rumah minimalis hingga hunian premium.",
+    "image_url": "/images/placeholders/house-modern.svg",
+    "display_order": 1
+  },
+  {
+    "id": "00000000-0000-4000-9000-000000000002",
+    "slug": "apartment",
+    "name": "Apartment",
+    "description": "Unit apartemen praktis di pusat kota.",
+    "image_url": "/images/placeholders/apartment.svg",
+    "display_order": 2
+  },
+  {
+    "id": "00000000-0000-4000-9000-000000000003",
+    "slug": "villa",
+    "name": "Villa",
+    "description": "Villa untuk hunian maupun investasi sewa.",
+    "image_url": "/images/placeholders/villa.svg",
+    "display_order": 3
+  },
+  {
+    "id": "00000000-0000-4000-9000-000000000004",
+    "slug": "land",
+    "name": "Land",
+    "description": "Kavling tanah siap bangun.",
+    "image_url": "/images/placeholders/land.svg",
+    "display_order": 4
+  },
+  {
+    "id": "00000000-0000-4000-9000-000000000005",
+    "slug": "commercial",
+    "name": "Commercial Property",
+    "description": "Ruko, kantor, dan ruang usaha.",
+    "image_url": "/images/placeholders/commercial.svg",
+    "display_order": 5
+  }
+];
+
+export const DEMO_PROPERTIES: Property[] = [
+  {
+    "id": "00000000-0000-4000-8000-000000000001",
+    "title": "Oscanada Residence (DEMO)",
+    "slug": "oscanada-residence-demo",
+    "description": "[DEMO] Data contoh untuk pengembangan — bukan properti nyata dan tidak untuk dijual/disewakan. Oscanada Residence adalah contoh listing house di area Jakarta Selatan untuk menampilkan tata letak halaman detail. Ganti atau hapus data ini melalui dashboard admin.",
+    "property_type": "house",
+    "price": 3250000000,
+    "price_period": "sale",
+    "location": "Jakarta Selatan",
+    "address": "Alamat demo — bukan properti nyata",
+    "land_area": 180,
+    "building_area": 220,
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "floors": 2,
+    "facilities": [
+      "Carport 2 mobil",
+      "Taman belakang",
+      "Dapur bersih & kotor",
+      "Keamanan 24 jam"
+    ],
+    "status": "available",
+    "featured": true,
+    "is_published": true,
+    "is_demo": true,
+    "rating": 4.8,
+    "created_at": daysAgo(2),
+    "updated_at": daysAgo(2),
+    "property_images": [
+      {
+        "id": "00000000-0000-4000-a000-000001000000",
+        "property_id": "00000000-0000-4000-8000-000000000001",
+        "image_url": "/images/placeholders/house-modern.svg",
+        "alt_text": "Ilustrasi placeholder Oscanada Residence (DEMO)",
+        "display_order": 0
+      },
+      {
+        "id": "00000000-0000-4000-a000-000001000001",
+        "property_id": "00000000-0000-4000-8000-000000000001",
+        "image_url": "/images/placeholders/interior.svg",
+        "alt_text": "Ilustrasi placeholder Oscanada Residence (DEMO)",
+        "display_order": 1
+      }
+    ]
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000002",
+    "title": "Pullman Loft (DEMO)",
+    "slug": "pullman-loft-demo",
+    "description": "[DEMO] Data contoh untuk pengembangan — bukan properti nyata dan tidak untuk dijual/disewakan. Pullman Loft adalah contoh listing apartment di area Jakarta Pusat untuk menampilkan tata letak halaman detail. Ganti atau hapus data ini melalui dashboard admin.",
+    "property_type": "apartment",
+    "price": 12500000,
+    "price_period": "month",
+    "location": "Jakarta Pusat",
+    "address": "Alamat demo — bukan properti nyata",
+    "land_area": null,
+    "building_area": 56,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "floors": 1,
+    "facilities": [
+      "Kolam renang",
+      "Gym",
+      "Akses kartu",
+      "Furnished"
+    ],
+    "status": "available",
+    "featured": false,
+    "is_published": true,
+    "is_demo": true,
+    "rating": 4.5,
+    "created_at": daysAgo(4),
+    "updated_at": daysAgo(4),
+    "property_images": [
+      {
+        "id": "00000000-0000-4000-a000-000002000000",
+        "property_id": "00000000-0000-4000-8000-000000000002",
+        "image_url": "/images/placeholders/apartment.svg",
+        "alt_text": "Ilustrasi placeholder Pullman Loft (DEMO)",
+        "display_order": 0
+      },
+      {
+        "id": "00000000-0000-4000-a000-000002000001",
+        "property_id": "00000000-0000-4000-8000-000000000002",
+        "image_url": "/images/placeholders/interior.svg",
+        "alt_text": "Ilustrasi placeholder Pullman Loft (DEMO)",
+        "display_order": 1
+      }
+    ]
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000003",
+    "title": "Holiday Villa Canggu (DEMO)",
+    "slug": "holiday-villa-canggu-demo",
+    "description": "[DEMO] Data contoh untuk pengembangan — bukan properti nyata dan tidak untuk dijual/disewakan. Holiday Villa Canggu adalah contoh listing villa di area Badung, Bali untuk menampilkan tata letak halaman detail. Ganti atau hapus data ini melalui dashboard admin.",
+    "property_type": "villa",
+    "price": 45000000,
+    "price_period": "month",
+    "location": "Badung, Bali",
+    "address": "Alamat demo — bukan properti nyata",
+    "land_area": 300,
+    "building_area": 210,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "floors": 2,
+    "facilities": [
+      "Private pool",
+      "Taman tropis",
+      "Furnished",
+      "Dekat pantai"
+    ],
+    "status": "available",
+    "featured": true,
+    "is_published": true,
+    "is_demo": true,
+    "rating": 5,
+    "created_at": daysAgo(1),
+    "updated_at": daysAgo(1),
+    "property_images": [
+      {
+        "id": "00000000-0000-4000-a000-000003000000",
+        "property_id": "00000000-0000-4000-8000-000000000003",
+        "image_url": "/images/placeholders/villa.svg",
+        "alt_text": "Ilustrasi placeholder Holiday Villa Canggu (DEMO)",
+        "display_order": 0
+      },
+      {
+        "id": "00000000-0000-4000-a000-000003000001",
+        "property_id": "00000000-0000-4000-8000-000000000003",
+        "image_url": "/images/placeholders/interior.svg",
+        "alt_text": "Ilustrasi placeholder Holiday Villa Canggu (DEMO)",
+        "display_order": 1
+      }
+    ]
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000004",
+    "title": "Venice Townhouse (DEMO)",
+    "slug": "venice-townhouse-demo",
+    "description": "[DEMO] Data contoh untuk pengembangan — bukan properti nyata dan tidak untuk dijual/disewakan. Venice Townhouse adalah contoh listing house di area Tangerang Selatan untuk menampilkan tata letak halaman detail. Ganti atau hapus data ini melalui dashboard admin.",
+    "property_type": "house",
+    "price": 1850000000,
+    "price_period": "sale",
+    "location": "Tangerang Selatan",
+    "address": "Alamat demo — bukan properti nyata",
+    "land_area": 120,
+    "building_area": 150,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "floors": 2,
+    "facilities": [
+      "One gate system",
+      "Taman",
+      "Carport"
+    ],
+    "status": "available",
+    "featured": true,
+    "is_published": true,
+    "is_demo": true,
+    "rating": 4.6,
+    "created_at": daysAgo(6),
+    "updated_at": daysAgo(6),
+    "property_images": [
+      {
+        "id": "00000000-0000-4000-a000-000004000000",
+        "property_id": "00000000-0000-4000-8000-000000000004",
+        "image_url": "/images/placeholders/interior.svg",
+        "alt_text": "Ilustrasi placeholder Venice Townhouse (DEMO)",
+        "display_order": 0
+      },
+      {
+        "id": "00000000-0000-4000-a000-000004000001",
+        "property_id": "00000000-0000-4000-8000-000000000004",
+        "image_url": "/images/placeholders/house-modern.svg",
+        "alt_text": "Ilustrasi placeholder Venice Townhouse (DEMO)",
+        "display_order": 1
+      }
+    ]
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000005",
+    "title": "Grizzly Cottage (DEMO)",
+    "slug": "grizzly-cottage-demo",
+    "description": "[DEMO] Data contoh untuk pengembangan — bukan properti nyata dan tidak untuk dijual/disewakan. Grizzly Cottage adalah contoh listing house di area Bandung untuk menampilkan tata letak halaman detail. Ganti atau hapus data ini melalui dashboard admin.",
+    "property_type": "house",
+    "price": 2100000000,
+    "price_period": "sale",
+    "location": "Bandung",
+    "address": "Alamat demo — bukan properti nyata",
+    "land_area": 250,
+    "building_area": 190,
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "floors": 2,
+    "facilities": [
+      "Teras luas",
+      "Udara sejuk",
+      "Carport",
+      "Halaman depan"
+    ],
+    "status": "sold",
+    "featured": true,
+    "is_published": true,
+    "is_demo": true,
+    "rating": 4.7,
+    "created_at": daysAgo(9),
+    "updated_at": daysAgo(9),
+    "property_images": [
+      {
+        "id": "00000000-0000-4000-a000-000005000000",
+        "property_id": "00000000-0000-4000-8000-000000000005",
+        "image_url": "/images/placeholders/porch.svg",
+        "alt_text": "Ilustrasi placeholder Grizzly Cottage (DEMO)",
+        "display_order": 0
+      },
+      {
+        "id": "00000000-0000-4000-a000-000005000001",
+        "property_id": "00000000-0000-4000-8000-000000000005",
+        "image_url": "/images/placeholders/house-wood.svg",
+        "alt_text": "Ilustrasi placeholder Grizzly Cottage (DEMO)",
+        "display_order": 1
+      }
+    ]
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000006",
+    "title": "Kavling Hijau Sentul (DEMO)",
+    "slug": "kavling-hijau-sentul-demo",
+    "description": "[DEMO] Data contoh untuk pengembangan — bukan properti nyata dan tidak untuk dijual/disewakan. Kavling Hijau Sentul adalah contoh listing land di area Bogor untuk menampilkan tata letak halaman detail. Ganti atau hapus data ini melalui dashboard admin.",
+    "property_type": "land",
+    "price": 950000000,
+    "price_period": "sale",
+    "location": "Bogor",
+    "address": "Alamat demo — bukan properti nyata",
+    "land_area": 400,
+    "building_area": null,
+    "bedrooms": null,
+    "bathrooms": null,
+    "floors": null,
+    "facilities": [
+      "SHM (perlu verifikasi)",
+      "Akses jalan 6 m",
+      "Lingkungan hijau"
+    ],
+    "status": "available",
+    "featured": false,
+    "is_published": true,
+    "is_demo": true,
+    "rating": null,
+    "created_at": daysAgo(12),
+    "updated_at": daysAgo(12),
+    "property_images": [
+      {
+        "id": "00000000-0000-4000-a000-000006000000",
+        "property_id": "00000000-0000-4000-8000-000000000006",
+        "image_url": "/images/placeholders/land.svg",
+        "alt_text": "Ilustrasi placeholder Kavling Hijau Sentul (DEMO)",
+        "display_order": 0
+      }
+    ]
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000007",
+    "title": "Ruko Niaga Darmo (DEMO)",
+    "slug": "ruko-niaga-darmo-demo",
+    "description": "[DEMO] Data contoh untuk pengembangan — bukan properti nyata dan tidak untuk dijual/disewakan. Ruko Niaga Darmo adalah contoh listing commercial property di area Surabaya untuk menampilkan tata letak halaman detail. Ganti atau hapus data ini melalui dashboard admin.",
+    "property_type": "commercial",
+    "price": 180000000,
+    "price_period": "year",
+    "location": "Surabaya",
+    "address": "Alamat demo — bukan properti nyata",
+    "land_area": 90,
+    "building_area": 240,
+    "bedrooms": null,
+    "bathrooms": 2,
+    "floors": 3,
+    "facilities": [
+      "Area parkir",
+      "Pinggir jalan utama",
+      "Listrik 11.000 VA"
+    ],
+    "status": "rented",
+    "featured": false,
+    "is_published": true,
+    "is_demo": true,
+    "rating": 4.2,
+    "created_at": daysAgo(15),
+    "updated_at": daysAgo(15),
+    "property_images": [
+      {
+        "id": "00000000-0000-4000-a000-000007000000",
+        "property_id": "00000000-0000-4000-8000-000000000007",
+        "image_url": "/images/placeholders/commercial.svg",
+        "alt_text": "Ilustrasi placeholder Ruko Niaga Darmo (DEMO)",
+        "display_order": 0
+      }
+    ]
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000008",
+    "title": "Skyline Suites (DEMO)",
+    "slug": "skyline-suites-demo",
+    "description": "[DEMO] Data contoh untuk pengembangan — bukan properti nyata dan tidak untuk dijual/disewakan. Skyline Suites adalah contoh listing apartment di area Surabaya untuk menampilkan tata letak halaman detail. Ganti atau hapus data ini melalui dashboard admin.",
+    "property_type": "apartment",
+    "price": 1250000000,
+    "price_period": "sale",
+    "location": "Surabaya",
+    "address": "Alamat demo — bukan properti nyata",
+    "land_area": null,
+    "building_area": 72,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "floors": 1,
+    "facilities": [
+      "City view",
+      "Kolam renang",
+      "Lobby 24 jam"
+    ],
+    "status": "available",
+    "featured": false,
+    "is_published": true,
+    "is_demo": true,
+    "rating": 4.4,
+    "created_at": daysAgo(18),
+    "updated_at": daysAgo(18),
+    "property_images": [
+      {
+        "id": "00000000-0000-4000-a000-000008000000",
+        "property_id": "00000000-0000-4000-8000-000000000008",
+        "image_url": "/images/placeholders/apartment.svg",
+        "alt_text": "Ilustrasi placeholder Skyline Suites (DEMO)",
+        "display_order": 0
+      }
+    ]
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000009",
+    "title": "Rumah Kayu Batu (DEMO)",
+    "slug": "rumah-kayu-batu-demo",
+    "description": "[DEMO] Data contoh untuk pengembangan — bukan properti nyata dan tidak untuk dijual/disewakan. Rumah Kayu Batu adalah contoh listing house di area Batu, Jawa Timur untuk menampilkan tata letak halaman detail. Ganti atau hapus data ini melalui dashboard admin.",
+    "property_type": "house",
+    "price": 1400000000,
+    "price_period": "sale",
+    "location": "Batu, Jawa Timur",
+    "address": "Alamat demo — bukan properti nyata",
+    "land_area": 200,
+    "building_area": 140,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "floors": 2,
+    "facilities": [
+      "Pemandangan gunung",
+      "Balkon",
+      "Taman"
+    ],
+    "status": "available",
+    "featured": false,
+    "is_published": true,
+    "is_demo": true,
+    "rating": 4.9,
+    "created_at": daysAgo(21),
+    "updated_at": daysAgo(21),
+    "property_images": [
+      {
+        "id": "00000000-0000-4000-a000-000009000000",
+        "property_id": "00000000-0000-4000-8000-000000000009",
+        "image_url": "/images/placeholders/house-wood.svg",
+        "alt_text": "Ilustrasi placeholder Rumah Kayu Batu (DEMO)",
+        "display_order": 0
+      },
+      {
+        "id": "00000000-0000-4000-a000-000009000001",
+        "property_id": "00000000-0000-4000-8000-000000000009",
+        "image_url": "/images/placeholders/porch.svg",
+        "alt_text": "Ilustrasi placeholder Rumah Kayu Batu (DEMO)",
+        "display_order": 1
+      }
+    ]
+  }
+];

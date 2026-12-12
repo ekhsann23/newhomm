@@ -1,0 +1,44 @@
+# Development Progress — new.Homm
+
+_Terakhir diperbarui: 12 Desember 2026_
+
+## Selesai
+| Phase | Item | Catatan |
+|---|---|---|
+| 1 | Analisis desain, sitemap, wireframe, design system, blueprint DB/admin, arsitektur | `docs/PHASE1_DESIGN_ANALYSIS.md` |
+| 2 | Setup Vite + React 18 + TS + Tailwind 3 + React Router 6 + Lucide | `package.json`, config |
+| 2 | Layout: header sticky + active state + menu mobile, footer + newsletter | `components/layout` |
+| 2 | Home: hero + search, Modern Building (01/02), Features, carousel katalog, Choose Your Type, Contact | `pages/Home` |
+| 2 | `/properties`: search, filter jenis/status/harga min-max, sort, Load More, state di URL | |
+| 2 | `/properties/:slug`: galeri, spesifikasi, fasilitas, agen, WhatsApp, Request Information, related | |
+| 2 | `/about`, `/contact`, `/help`, `/privacy`, `/terms` (placeholder ditandai), 404 | |
+| 2 | SEO: title/meta/OG/canonical per halaman, JSON-LD (WebSite, RealEstateListing, Breadcrumb), sitemap, robots | |
+| 3 | Migration: 7 tabel, FK, index, constraint, RLS, storage bucket | `supabase/migrations` |
+| 3 | Seed DEMO (9 properti, 5 kategori, settings) | `supabase/seed.sql` |
+| 3 | Service layer terhubung Supabase + mode pratinjau DEMO bila env kosong | `src/services` |
+| 4 (sebagian) | Contact form → `inquiries`, newsletter → `newsletter_subscribers`, WhatsApp link | validasi + honeypot |
+
+## Belum diverifikasi (penting)
+- Kode ditulis di lingkungan **tanpa akses npm**, jadi `npm install`, `npm run build`,
+  dan uji browser **belum dijalankan**. Pemeriksaan yang sudah dilakukan: type-check
+  TypeScript dengan stub library (lolos untuk kode proyek). Langkah pertama berikutnya:
+  `npm install && npm run build`, perbaiki bila ada error.
+- Migration SQL belum dijalankan di Supabase sungguhan.
+
+## Berikutnya
+1. Build & uji lokal; uji responsif 360/390/768/1024/1440.
+2. **Phase 4** — `/admin/login`, `ProtectedRoute` (sesi + `admin_profiles`), overview statistik,
+   CRUD properti + upload foto ke Storage (kompres ke WebP di browser), inquiry management,
+   website settings (logo, headline, kontak, sosial).
+3. Phase 5 — pengujian RLS dengan akun anon & admin, Lighthouse, mobile browser.
+4. Phase 6 — deploy Cloudflare Pages.
+
+## Keputusan desain
+- Coral `#F04450` (prompt) dipakai, bukan `#F9474E` (sampling referensi), demi kontras.
+- Hero memakai sans-serif tebal seperti referensi; judul section memakai Playfair Display.
+- Kolom tambahan di `properties`: `is_published`, `is_demo`, `rating`.
+- Fitur "Integrated Payments" & "Verified Property" diberi label **Segera** karena belum ada.
+- Gambar: ilustrasi SVG placeholder lokal (legal), diganti foto asli via admin.
+
+## Error yang belum selesai
+- Tidak ada yang diketahui; belum ada build nyata (lihat di atas).

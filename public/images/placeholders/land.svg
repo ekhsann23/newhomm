@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Ilustrasi kavling tanah">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8d3f0"/><stop offset="1" stop-color="#f3f7ea"/></linearGradient></defs>
+<rect width="1200" height="900" fill="url(#s)"/>
+<rect y="730" width="1200" height="170" fill="#7da862"/>
+<path d="M0 560 Q 300 470 600 540 T 1200 520 V 900 H0z" fill="#9bbf7a"/><path d="M0 650 Q 400 590 800 660 T 1200 640 V 900 H0z" fill="#7da862"/><rect x="420" y="560" width="8" height="140" fill="#fff"/><rect x="780" y="580" width="8" height="140" fill="#fff"/><path d="M424 600 L784 620" stroke="#F04450" stroke-width="5" stroke-dasharray="14 10"/><rect x="174" y="520" width="12" height="84.0" fill="#6b5a4a"/><circle cx="180" cy="508.0" r="60" fill="#4e7a4f"/><circle cx="144.0" cy="532.0" r="42.0" fill="#4e7a4f" opacity=".9"/><rect x="1014" y="500" width="12" height="98.0" fill="#6b5a4a"/><circle cx="1020" cy="486.0" r="70" fill="#4e7a4f"/><circle cx="978.0" cy="514.0" r="49.0" fill="#4e7a4f" opacity=".9"/>
+<text x="1172" y="876" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="22" fill="#ffffff" fill-opacity=".85" letter-spacing="3">PLACEHOLDER · new.Homm</text>
+</svg>

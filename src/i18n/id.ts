@@ -1,0 +1,47 @@
+export const id = {
+  nav: {
+    home: 'Home',
+    services: 'Services',
+    properties: 'Properties',
+    features: 'Features',
+    about: 'About Us',
+    contact: 'Contact',
+    getStarted: 'Get Started',
+    openMenu: 'Buka menu',
+    closeMenu: 'Tutup menu',
+  },
+  common: {
+    viewDetails: 'View Details',
+    learnMore: 'Learn More',
+    loading: 'Memuat…',
+    loadMore: 'Muat lebih banyak',
+    retry: 'Coba lagi',
+    previous: 'Sebelumnya',
+    next: 'Berikutnya',
+    demo: 'DEMO',
+    listings: 'listing',
+    search: 'Search',
+    reset: 'Reset filter',
+  },
+  status: { available: 'Tersedia', sold: 'Terjual', rented: 'Tersewa' } as Record<string, string>,
+  period: { sale: '', month: '/bulan', year: '/tahun' } as Record<string, string>,
+  form: {
+    fullName: 'Full Name',
+    email: 'Email Address',
+    phone: 'Phone Number',
+    interested: 'Interested Property',
+    interestedNone: 'Belum memilih / pertanyaan umum',
+    message: 'Message',
+    send: 'Send Now',
+    sending: 'Mengirim…',
+    success: 'Terima kasih! Pesan Anda sudah kami terima. Tim kami akan segera menghubungi Anda.',
+    failed: 'Pesan gagal dikirim. Silakan coba lagi beberapa saat lagi.',
+    backendMissing: 'Formulir belum dapat menyimpan data karena database belum dikonfigurasi.',
+  },
+  search: {
+    placeholder: 'Cari nama properti atau lokasi…',
+    allTypes: 'Semua jenis',
+  },
+};
+
+export type Dictionary = typeof id;
