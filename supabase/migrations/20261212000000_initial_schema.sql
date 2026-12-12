@@ -145,6 +145,20 @@ revoke all on function public.is_admin() from public;
 grant execute on function public.is_admin() to anon, authenticated;
 
 -- =============================================================================
+-- Hak akses Data API (project baru Supabase tidak lagi memberi grant otomatis).
+-- Grant hanya membuka pintu; baris mana yang boleh dibaca/diubah tetap ditentukan RLS.
+-- =============================================================================
+grant usage on schema public to anon, authenticated;
+grant select on public.categories, public.properties, public.property_images, public.website_settings
+  to anon, authenticated;
+grant insert on public.inquiries, public.newsletter_subscribers to anon, authenticated;
+grant select, insert, update, delete on
+  public.categories, public.properties, public.property_images, public.website_settings,
+  public.inquiries, public.newsletter_subscribers
+  to authenticated;
+grant select on public.admin_profiles to authenticated;
+
+-- =============================================================================
 -- Row Level Security
 -- =============================================================================
 alter table public.categories             enable row level security;

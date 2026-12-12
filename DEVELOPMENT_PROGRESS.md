@@ -18,12 +18,21 @@ _Terakhir diperbarui: 12 Desember 2026_
 | 3 | Service layer terhubung Supabase + mode pratinjau DEMO bila env kosong | `src/services` |
 | 4 (sebagian) | Contact form → `inquiries`, newsletter → `newsletter_subscribers`, WhatsApp link | validasi + honeypot |
 
+## Infrastruktur (12 Des 2026)
+- GitHub: github.com/ekhsann23/newhomm (public), branch `main`.
+- Supabase: project `newhomm` (ref `jdqgvegnmqepypovtrgg`, Singapore, Free) di organisasi
+  `kamtu-halal-tour`. Migration + seed sudah dijalankan. Uji RLS dengan anon key lolos: baca
+  9 properti/5 kategori/15 foto/11 settings; insert inquiry OK; baca inquiry, insert dengan
+  status palsu, dan update properti tanpa login → ditolak.
+- Catatan: project Supabase baru tidak memberi grant Data API otomatis → migration kini berisi
+  `GRANT` eksplisit (RLS tetap penentu baris).
+- Hosting: Netlify (sedang disiapkan).
+
 ## Belum diverifikasi (penting)
 - Kode ditulis di lingkungan **tanpa akses npm**, jadi `npm install`, `npm run build`,
   dan uji browser **belum dijalankan**. Pemeriksaan yang sudah dilakukan: type-check
   TypeScript dengan stub library (lolos untuk kode proyek). Langkah pertama berikutnya:
   `npm install && npm run build`, perbaiki bila ada error.
-- Migration SQL belum dijalankan di Supabase sungguhan.
 
 ## Berikutnya
 1. Build & uji lokal; uji responsif 360/390/768/1024/1440.
